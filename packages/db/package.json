@@ -1,0 +1,14 @@
+{
+  "name": "@scheduler/db",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "prisma:generate": "echo Prisma generate not implemented yet",
+    "prisma:migrate": "echo Prisma migrate not implemented yet",
+    "prisma:studio": "echo Prisma studio not implemented yet"
+  },
+  "dependencies": {
+    "@prisma/client": "^7.8.0",
+    "prisma": "^7.8.0"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "@scheduler/shared",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "echo Shared build script not implemented yet",
+    "lint": "echo Shared lint script not implemented yet",
+    "test": "echo Shared test script not implemented yet"
+  }
+}
